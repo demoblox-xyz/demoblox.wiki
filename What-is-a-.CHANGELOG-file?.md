@@ -1,0 +1,1 @@
+A .CHANGELOG file is the file extension used for our changelogs!
